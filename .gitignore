@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+clips/
+*.avi
+*.mp4
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.pt
+*.audit.json
+*.bak*
+model/best-*.onnx
